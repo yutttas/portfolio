@@ -24,6 +24,12 @@ const timeline = [
     description:
       '社内のAI推進プロジェクトに一部参画しつつ、個人でもAIを活用したアプリ開発に挑戦。時間管理、家計管理、旅行計画など、生活を便利にする小さなプロダクトづくりを楽しんでいます。',
   },
+  {
+    period: '2025.12',
+    title: 'You ware ハッカソン東京2025 準優勝',
+    description:
+      '個人開発学習を初めて3ヶ月でハッカソンに出場。残り物でレシピを生成する献立ガチャサービスのアイディア性を評価いただき準優勝',
+  },
 ]
 
 export default function CareerTimeline() {
